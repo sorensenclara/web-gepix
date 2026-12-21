@@ -16,7 +16,7 @@ Sitio estático e independiente, con el mismo HTML, CSS y JS compartidos que web
 
 ## Pendiente
 
-- Planes y precios: el brochure no los tiene, así que la página no muestra planes (la pregunta «¿Cuánto cuesta?» deriva al formulario).
+- Planes: Básico $20.000 (1 pantalla), Plus $40.000 (hasta 5) y PlusGame $60.000 (Plus + gamificación), por mes.
 - Al definir el dominio: actualizar `canonical`, `og:url`, `robots.txt` y `sitemap.xml`.
 
 ## Ver localmente

@@ -116,3 +116,16 @@
 .pp-theme-gepix .pp-form .pp-btn-primary { background: linear-gradient(90deg, #e44190 0%, #a8358f 50%, #56378d 100%); }
 .pp-theme-gepix .pp-form .pp-btn-primary:hover { background: var(--pp-heading); }
 @media (max-width: 900px) { .pp-showcase-grid .gx-figure { margin-top: 8px; } .gx-pains { margin-top: 28px; } .gx-game-sub { margin-top: 40px; } }
+
+/* Planes: Básico, Plus y PlusGame */
+.gp-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.gx-plan-dark .gp-plan-head, .gx-plan-dark .gp-plan-name, .gx-plan-dark .gp-plan-sub { color: #fff; }
+.gx-plan-tag { display: inline-flex; align-items: center; gap: 6px; width: fit-content; margin: 0 0 6px; padding: 3px 12px; border-radius: 999px; background: #e44190; color: #fff; font-size: .8rem; font-weight: 700; }
+.gx-plan-tag .icon { width: 1.1em; height: 1.1em; }
+.pp-theme-gepix .gp-plan .gp-btn { background: linear-gradient(90deg, #e44190 0%, #a8358f 50%, #56378d 100%) border-box no-repeat; color: #fff; }
+.pp-theme-gepix .gp-plan .gp-btn:hover, .pp-theme-gepix .gp-plan .gp-btn:focus-visible { background: var(--pp-heading); color: #fff; }
+.pp-theme-gepix .gp-feats-title { color: #472769; }
+.pp-theme-gepix .gp-check { color: #e44190; }
+.pp-theme-gepix .gp-common { background: #fff; }
+@media (max-width: 1080px) { .gp-grid-3 { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; } }
+@media (max-width: 860px) { .gp-grid-3 .gp-plan { grid-row: auto; grid-template-rows: auto auto auto auto; } }
