@@ -72,7 +72,7 @@
 /* Beneficios: imagen de la estación de servicio al lado del encabezado */
 .gx-benefits-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(28px, 4vw, 56px); align-items: center; margin-bottom: clamp(32px, 4vw, 48px); }
 .gx-benefits-head .pp-head { margin: 0; text-align: left; justify-items: start; }
-.gx-benefits-head .gx-figure img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; }
+.gx-benefits-head .gx-figure img { aspect-ratio: 480 / 470; object-fit: cover; }
 @media (max-width: 860px) { .gx-benefits-head { grid-template-columns: minmax(0, 1fr); } }
 
 /* Cómo funciona: flujo del panel a las pantallas */
@@ -137,3 +137,10 @@
 .gx-panel-shot figcaption { padding: 0 24px; color: var(--pp-muted); line-height: 1.45; }
 .gx-panel-shot figcaption strong { display: block; color: var(--pp-heading); font-size: 1.15rem; }
 @media (max-width: 900px) { .gx-panel-grid { grid-template-columns: minmax(0, 1fr); } .gx-panel-shot figcaption { padding: 0 8px; } }
+
+/* Banda de llamada a la acción: degradé de marca con el isotipo, sin foto */
+.pp-cta.gx-cta { overflow: hidden; background: radial-gradient(60% 90% at 85% 50%, rgba(228, 65, 144, .55) 0%, rgba(228, 65, 144, 0) 70%), linear-gradient(110deg, #2e1648 0%, #472769 55%, #7a3592 100%); }
+.gx-cta::after { content: ""; position: absolute; right: max(4vw, calc((100vw - 1240px) / 2)); top: 50%; width: clamp(180px, 26vw, 340px); aspect-ratio: 1; transform: translateY(-50%);
+  background: url('../img/recursos/gepix-isotipo-blanco.svg') center / contain no-repeat; opacity: .9; pointer-events: none; }
+.gx-cta .pp-container { position: relative; z-index: 1; }
+@media (max-width: 860px) { .pp-cta.gx-cta { background: linear-gradient(160deg, #2e1648 0%, #472769 60%, #7a3592 100%); } .gx-cta::after { width: 140px; top: 24px; right: 16px; transform: none; opacity: .18; } }
