@@ -131,11 +131,42 @@
   .gxp-kicker::after { width: 28px; }
 }
 
-/* Beneficios: imagen de la estación de servicio al lado del encabezado */
-.gx-benefits-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(28px, 4vw, 56px); align-items: center; margin-bottom: clamp(32px, 4vw, 48px); }
-.gx-benefits-head .pp-head { margin: 0; text-align: left; justify-items: start; }
-.gx-benefits-head .gx-figure img { aspect-ratio: 480 / 470; object-fit: cover; }
-@media (max-width: 860px) { .gx-benefits-head { grid-template-columns: minmax(0, 1fr); } }
+/* =========================================================
+   BENEFICIOS · rediseño (dic 2026): encabezado centrado + 6 tarjetas con íconos Lucide
+   ========================================================= */
+.gxb { position: relative; background: #fff; padding-block: clamp(72px, 5.5vw, 80px) calc(clamp(72px, 5.5vw, 80px) + 40px); }
+.gxb-head { max-width: 800px; margin: 0 auto clamp(36px, 4vw, 52px); text-align: center; display: grid; gap: 16px; justify-items: center; }
+.gxb-kicker { margin: 0; display: flex; align-items: center; gap: 16px; color: #c81d73; font-weight: 700; font-size: clamp(.8rem, 1vw, .95rem); letter-spacing: .1em; text-transform: uppercase; }
+.gxb-kicker::before, .gxb-kicker::after { content: ""; width: 56px; height: 2px; border-radius: 2px; background: #ed298a; }
+.gxb h2 { margin: 0; color: #35194e; font-size: clamp(2rem, 3.2vw, 2.9rem); line-height: 1.12; letter-spacing: -.01em; }
+.gxb h2 span { color: #ed298a; }
+.gxb-head > p:last-child { margin: 0; color: #4b4155; font-size: clamp(1.02rem, 1.3vw, 1.2rem); line-height: 1.55; }
+.gxb-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.gxb-card { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 20px; align-items: start; padding: 26px 26px 28px; border: 1px solid #ece4f3; border-radius: 20px; background: #fff; box-shadow: 0 4px 14px rgba(53, 25, 78, .04); }
+.gxb-ico { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; }
+.gxb-svg { width: 32px; height: 32px; }
+.gxb-f .gxb-ico { background: #fce8f3; color: #ed298a; }
+.gxb-v .gxb-ico { background: #f0e8f8; color: #71349b; }
+.gxb-card h3 { margin: 2px 0 8px; color: #35194e; font-size: clamp(1.1rem, 1.35vw, 1.3rem); line-height: 1.2; }
+.gxb-card p { margin: 0; color: #4b4155; line-height: 1.5; }
+.gxb-wave { position: absolute; left: 0; right: 0; bottom: -1px; display: block; width: 100%; height: 80px; }
+@media (max-width: 1199px) {
+  .gxb { padding-block: 64px calc(56px + 30px); }
+  .gxb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .gxb-wave { height: 50px; }
+}
+@media (max-width: 767px) {
+  .gxb { padding-block: 40px calc(40px + 30px); }
+  .gxb .pp-container { padding-inline: 20px; }
+  .gxb-kicker::before, .gxb-kicker::after { width: 28px; }
+  .gxb h2 { font-size: clamp(1.75rem, 7.4vw, 2.1rem); }
+  .gxb-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .gxb-card { grid-template-columns: 48px minmax(0, 1fr); gap: 14px; padding: 16px 16px 18px; border-radius: 16px; }
+  .gxb-ico { width: 48px; height: 48px; border-radius: 16px; }
+  .gxb-svg { width: 26px; height: 26px; }
+  .gxb-card h3 { margin-bottom: 4px; font-size: clamp(1.05rem, 4.6vw, 1.15rem); }
+  .gxb-wave { height: 30px; }
+}
 
 /* Cómo funciona: flujo del panel a las pantallas */
 .gx-flow { margin: clamp(8px, 2vw, 24px) auto 0; max-width: 1100px; }
