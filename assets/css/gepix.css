@@ -241,3 +241,51 @@
   background: url('../img/recursos/gepix-isotipo-blanco.svg') center / contain no-repeat; opacity: .9; pointer-events: none; }
 .gx-cta .pp-container { position: relative; z-index: 1; }
 @media (max-width: 860px) { .pp-cta.gx-cta { background: linear-gradient(160deg, #2e1648 0%, #472769 60%, #7a3592 100%); } .gx-cta::after { width: 140px; top: 24px; right: 16px; transform: none; opacity: .18; } }
+
+/* =========================================================
+   CONTINUIDAD ENTRE SECCIONES (dic 2026)
+   Hero → Problema: mismo tono en la unión (#F9EEF7) · Problema → Beneficios: fundido a blanco
+   Beneficios → Cómo funciona: doble onda lavanda · Cómo funciona → Panel: fundido a blanco
+   Panel → Gamificación: onda a violeta oscuro · Gamificación → Banner: mismo violeta en la unión
+   Banner → Para quién: onda blanca · Para quién → Planes → Sobre GEPIX: fundido y fondo lavanda continuo
+   Sobre GEPIX → Preguntas → Material: fundidos suaves
+   ========================================================= */
+:root { --gx-fade: 72px; --gx-wave-h: 72px; --gx-join: #f9eef7; --gx-lav: #f7f2fb; --gx-violet-join: #3b1f5c; }
+@media (max-width: 1199px) { :root { --gx-fade: 48px; --gx-wave-h: 46px; } }
+@media (max-width: 767px) { :root { --gx-fade: 28px; --gx-wave-h: 28px; } }
+
+/* Hero → Problema: el borde inferior del hero termina exactamente en el tono con el que empieza Problema */
+.gxh { background: linear-gradient(180deg, rgba(249, 238, 247, 0) 55%, var(--gx-join) 100%), linear-gradient(115deg, #fff 0%, #fff 20%, #fcebf5 60%, #f4edf9 100%); }
+@media (max-width: 1199px) { .gxh { background: linear-gradient(180deg, #fff 0%, #fcebf5 60%, var(--gx-join) 100%); } }
+.gxh-band, .gxh-media picture { bottom: -1px; }
+
+/* Problema: arranca en el tono del hero y se funde a blanco en sus últimos px (solo el fondo) */
+.gxp { background: linear-gradient(180deg, var(--gx-join) 0%, #f5eefa 50%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
+
+/* Beneficios → Cómo funciona: la onda ya termina en #F7F2FB; menos aire arriba de Cómo funciona */
+.gxb-wave { height: var(--gx-wave-h); }
+.gxb { padding-bottom: calc(clamp(48px, 4vw, 64px) + var(--gx-wave-h)); }
+#como-funciona { padding-top: clamp(32px, 4vw, 56px); }
+
+/* Cómo funciona → Panel: fundido lavanda a blanco */
+#como-funciona { background: linear-gradient(180deg, var(--gx-lav) 0%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
+
+/* Ondas al pie de una sección (Panel y Banner comercial) */
+.gx-has-wave { position: relative; padding-bottom: calc(clamp(56px, 6vw, 96px) + var(--gx-wave-h)) !important; }
+.gx-wave { position: absolute; left: 0; right: 0; bottom: -1px; display: block; width: 100%; height: calc(var(--gx-wave-h) + 1px); pointer-events: none; }
+.gx-cta .gx-wave { z-index: 2; }
+
+/* Gamificación → Banner comercial: mismo violeta en la unión */
+.gx-game { background: linear-gradient(180deg, #2e1648 0%, #472769 70%, var(--gx-violet-join) 100%); padding-top: clamp(40px, 4.5vw, 72px); }
+.pp-cta.gx-cta { background: linear-gradient(180deg, var(--gx-violet-join) 0%, rgba(59, 31, 92, 0) 140px), radial-gradient(60% 90% at 85% 50%, rgba(228, 65, 144, .55) 0%, rgba(228, 65, 144, 0) 70%), linear-gradient(110deg, #2e1648 0%, #472769 55%, #7a3592 100%); }
+@media (max-width: 860px) { .pp-cta.gx-cta { background: linear-gradient(180deg, var(--gx-violet-join) 0%, #472769 45%, #7a3592 100%); } }
+.pp-cta.gx-cta::after { top: calc(50% - var(--gx-wave-h) / 2); }
+
+/* Para quién → Planes: fundido blanco a lavanda; Planes y Sobre GEPIX comparten el mismo lavanda continuo */
+#para-quien { padding-top: clamp(40px, 4.5vw, 64px); background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); }
+#planes, #nosotros { background-color: var(--gx-lav); }
+#nosotros { padding-top: clamp(32px, 3.5vw, 56px); }
+
+/* Sobre GEPIX → Preguntas → Material: fundidos lavanda ↔ blanco */
+#nosotros { background: linear-gradient(180deg, var(--gx-lav) 0%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
+#faq { background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); }
