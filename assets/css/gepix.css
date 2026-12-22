@@ -341,20 +341,9 @@
 .gxc-form { box-shadow: 0 6px 20px rgba(53, 25, 78, .06); border: 1px solid #ece4f3; }
 .gxc-form h3 { margin: 0; color: #35194e; font-size: 1.35rem; }
 .gxc-form input, .gxc-form textarea { min-height: 44px; font-size: 16px; }
-.gxc-geneos { margin-top: clamp(32px, 4vw, 48px); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 22px clamp(20px, 3vw, 32px); border-radius: 18px; background: #35194e; color: #fff; }
-.gxc-geneos-logo img { display: block; height: 40px; width: auto; }
-.gxc-geneos-copy p { margin: 0 0 8px; color: rgba(255, 255, 255, .88); line-height: 1.5; }
-.gxc-geneos-copy strong { color: #fff; }
-.gxc-geneos-copy ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
-.gxc-geneos-copy li { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
-.gxc-geneos-copy .icon { width: 1.05em; height: 1.05em; color: #ff9ccc; }
-.gxc-geneos-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #ff9ccc; font-weight: 700; text-decoration: none; white-space: nowrap; }
-.gxc-geneos-link:hover { text-decoration: underline; }
-.gxc-geneos-link .icon { width: 1em; height: 1em; }
 @media (max-width: 899px) {
   .gxc-grid { grid-template-columns: minmax(0, 1fr); }
   .gxc-form { order: -1; }
-  .gxc-geneos { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 479px) { .gxc-brochure { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; } }
 
@@ -420,8 +409,6 @@
 .gxc-form textarea { min-height: 88px; }
 /* Mobile: contacto y preguntas más compactos */
 @media (max-width: 767px) {
-  .gxc-geneos { margin-top: 24px; padding: 18px; gap: 10px; }
-  .gxc-geneos-logo img { height: 32px; }
   .gxc-grid { gap: 22px; }
   .gxq .pp-faq { gap: 18px; }
   .gxq .pp-faq-list summary { padding: 12px 0; font-size: .98rem; }
@@ -455,3 +442,15 @@
   .gx-ribbon { display: none; }
   .gx-plan-pad { display: inline-block; }
 }
+
+/* Pie: el logo de GENEOS acompaña, más chico que el de GEPIX */
+.standalone.pp-theme-gepix .footer-geneos img { width: 104px; }
+
+/* Hero desktop: foto más chica (48 % del ancho) y hero más bajo; el texto gana aire */
+@media (min-width: 1200px) {
+  .gxh { --gxh-media-w: 48%; min-height: clamp(440px, 32vw, 540px); }
+  .gxh-copy { width: 50%; padding-right: clamp(24px, 3vw, 56px); }
+  .gxh-photo { object-position: 48% 74%; }
+}
+@media (min-width: 1400px) { .gxh-photo { object-position: 62% 74%; } }
+@media (min-width: 1700px) { .gxh-photo { object-position: 52% 74%; } }
