@@ -429,27 +429,29 @@
 }
 
 /* =========================================================
-   PLANES · diferenciación cromática (dic 2026)
-   Básico #59418D · Plus #432363 · PlusGame #C91D78 → #E42D8B, con cinta «Gamificación»
+   PLANES · dos líneas funcionales (dic 2026)
+   Cartelería digital: Básico (rosa suave #F8D9E9 + rosa oscuro #84204F) y Plus (fucsia #C91D78)
+   Gamificación: PlusGame (violeta profundo #301744, el de la sección Gamificación y del brochure)
+   Contrastes: #84204F sobre #F8D9E9 7,4:1 · blanco sobre #C91D78 5,5:1 · blanco sobre #301744 15:1
    ========================================================= */
-.gxl .gp-plan { position: relative; }
-.gxl .gp-plan-head { align-content: start; }
-.gxl .gx-plan-plusgame .gp-plan-head { background: linear-gradient(120deg, #c91d78 0%, #e42d8b 100%); }
-.gxl .gx-plan-plusgame { border: 1.5px solid #f3a6cb; }
-.gxl .gp-plan .gp-btn { background: var(--gp-c); color: #fff; text-shadow: none; }
-.gxl .gx-plan-plusgame .gp-btn { background: linear-gradient(90deg, #c91d78 0%, #e42d8b 100%); }
-.gxl .gp-plan .gp-btn:hover, .gxl .gp-plan .gp-btn:focus-visible { background: #35194e; color: #fff; }
-.gxl .gp-feats-title { color: var(--gp-c); }
-.gxl .gx-plan-plusgame .gp-feats-title { color: #a8155f; }
-.gxl .gp-check { background: color-mix(in srgb, var(--gp-c) 13%, #fff); color: var(--gp-c); }
-.gxl .gx-plan-plusgame .gp-check { color: #a8155f; }
-/* Cinta diagonal: fuera del flujo, no cambia la altura del encabezado ni mueve el título */
+.gxl .gp-plan { position: relative; --gp-accent: var(--gp-c); --gp-soft: color-mix(in srgb, var(--gp-c) 12%, #fff); }
+.gxl .gx-plan-basico { --gp-accent: #84204f; --gp-soft: #fce8f3; }
+.gxl .gx-plan-plus { --gp-accent: #c91d78; --gp-soft: #fce8f3; }
+.gxl .gx-plan-plusgame { --gp-accent: #301744; --gp-soft: #efe8f6; }
+.gxl .gp-plan-head { align-content: start; background: var(--gp-c); color: var(--gp-ink); }
+.gxl .gp-plan-head .gp-plan-name, .gxl .gp-plan-head .gp-plan-sub { color: var(--gp-ink); }
+.gxl .gp-price-amount { color: var(--gp-accent); }
+.gxl .gp-feats-title { color: var(--gp-accent); }
+.gxl .gp-check { background: var(--gp-soft); color: var(--gp-accent); }
+.gxl .gp-plan .gp-btn { background: var(--gp-accent); color: #fff; text-shadow: none; }
+.gxl .gp-plan .gp-btn:hover, .gxl .gp-plan .gp-btn:focus-visible { background: color-mix(in srgb, var(--gp-accent) 82%, #000); color: #fff; }
+/* Cinta diagonal fucsia (fuera del flujo: no cambia la altura del encabezado ni mueve el título) */
 .gx-ribbon { position: absolute; z-index: 2; top: 34px; right: -46px; width: 190px; padding: 5px 0; transform: rotate(45deg);
-  background: #35194e; color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; text-align: center;
-  box-shadow: 0 2px 6px rgba(20, 8, 32, .25); pointer-events: none; }
-.gx-plan-pad { display: none; width: .8em; height: .8em; margin-left: 10px; vertical-align: -.05em; }
-/* Mobile angosto (menos de 380 px): en lugar de la cinta, ícono de juego junto al título */
-@media (max-width: 379px) {
+  background: #d11f7e; color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; text-align: center;
+  box-shadow: 0 2px 6px rgba(20, 8, 32, .3); pointer-events: none; }
+.gx-plan-pad { display: none; width: .8em; height: .8em; margin-left: 10px; vertical-align: -.05em; color: #ff9ccc; }
+/* Mobile angosto (menos de 400 px): en lugar de la cinta, ícono de juego junto al título */
+@media (max-width: 399px) {
   .gx-ribbon { display: none; }
   .gx-plan-pad { display: inline-block; }
 }
