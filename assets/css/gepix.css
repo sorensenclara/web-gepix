@@ -63,10 +63,10 @@
 .gxh-band { position: absolute; inset: 0; width: 100%; height: 100%; }
 .gxh-band-m { display: none; }
 .gxh-media picture { position: absolute; inset: 0; }
-.gxh-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 46% 60%;
+.gxh-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 46% 74%;
   -webkit-clip-path: url(#gxhClipD); clip-path: url(#gxhClipD); }
 .gxh-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
-@media (min-width: 1700px) { .gxh-photo { object-position: 40% 60%; } }
+@media (min-width: 1700px) { .gxh-photo { object-position: 40% 74%; } }
 
 /* Tablet y mobile: texto arriba y foto debajo, con la curva convertida en horizontal.
    La foto es panorámica (16:9): en dos columnas a 768–1199 px no entran a la vez la computadora y el televisor. */
@@ -76,7 +76,7 @@
   .gxh h1 { font-size: clamp(1.9rem, 5.6vw, 3rem); }
   .gxh-media { position: relative; width: 100%; aspect-ratio: 16 / 9.6; margin-top: clamp(10px, 3vw, 28px); }
   .gxh-band-d { display: none; } .gxh-band-m { display: inline; }
-  .gxh-photo { -webkit-clip-path: url(#gxhClipM); clip-path: url(#gxhClipM); object-position: 50% 70%; }
+  .gxh-photo { -webkit-clip-path: url(#gxhClipM); clip-path: url(#gxhClipM); object-position: 50% 62%; }
 }
 @media (max-width: 767px) {
   .gxh-copy { padding: 32px 20px 0; }
@@ -84,7 +84,7 @@
   .gxh-kicker::after { width: 32px; }
   .gxh-actions .gxh-btn { flex: 1 1 190px; justify-content: center; }
   .gxh-feats li { white-space: normal; }
-  .gxh-media { aspect-ratio: 16 / 10.2; }
+  .gxh-media { aspect-ratio: 16 / 10.6; }
 }
 
 /* =========================================================
