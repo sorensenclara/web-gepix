@@ -96,8 +96,10 @@
 /* =========================================================
    EL PROBLEMA QUE RESOLVEMOS · rediseño (dic 2026): texto 45 % + foto 55 % con curva detrás
    ========================================================= */
-.gxp { position: relative; overflow: hidden; padding-block: 80px; background: linear-gradient(120deg, #f7f2fb 0%, #f4edf9 45%, #fcebf5 100%); }
-.gxp-grid { display: grid; grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); gap: clamp(48px, 4.5vw, 64px); align-items: center; }
+.gxp { position: relative; overflow: hidden; padding-block: 80px; background: linear-gradient(120deg, #fcebf5 0%, #f4edf9 55%, #f7f2fb 100%); }
+/* Desktop: foto a la izquierda y texto a la derecha (en el HTML el texto va primero, para mobile) */
+.gxp-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 4.5vw, 64px); align-items: center; }
+.gxp-media { order: -1; }
 .gxp-copy { display: grid; gap: 18px; align-content: center; }
 .gxp-copy > p { margin: 0; max-width: 34em; color: #3d3247; font-size: clamp(1rem, 1.15vw, 1.15rem); line-height: 1.55; }
 .gxp-copy strong { color: #35194e; }
@@ -111,21 +113,23 @@
 .gxp-close .icon { width: 1.6em; height: 1.6em; color: #ed298a; flex: none; }
 
 .gxp-media { position: relative; isolation: isolate; margin: 0; padding: 0; }
-.gxp-curve { position: absolute; z-index: -1; left: -6.5%; top: -13%; width: 104%; height: auto; pointer-events: none; }
+/* Curva chica y sutil en la esquina superior izquierda de la foto (no repite la curva grande del hero) */
+.gxp-curve { position: absolute; z-index: -1; left: -5%; top: -9%; width: 52%; height: auto; opacity: .9; pointer-events: none; }
 .gxp-photo { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 24px; box-shadow: 0 18px 40px rgba(53, 25, 78, .12); }
 
 @media (max-width: 1199px) {
   .gxp { padding-block: 56px; }
-  .gxp-grid { gap: clamp(28px, 3.5vw, 44px); grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); }
+  .gxp-grid { gap: clamp(28px, 3.5vw, 40px); }
   .gxp h2 { font-size: clamp(2rem, 3.6vw, 2.5rem); }
   .gxp-copy { gap: 14px; }
-  .gxp-curve { left: -5%; top: -11%; width: 100%; }
+  .gxp-curve { left: -4%; top: -8%; width: 48%; }
 }
 @media (max-width: 767px) {
   .gxp { padding-block: 40px 48px; }
   .gxp-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-inline: clamp(20px, 5.5vw, 24px); }
+  .gxp-media { order: 0; }
   .gxp h2 { font-size: clamp(2rem, 9vw, 2.25rem); }
-  .gxp-curve { left: -3.5%; top: -10%; width: 100%; }
+  .gxp-curve { left: -3%; top: -8%; width: 50%; }
   .gxp-photo { border-radius: 16px; }
   .gxp-kicker { letter-spacing: .06em; font-size: .78rem !important; gap: 10px; }
   .gxp-kicker::after { width: 28px; }
