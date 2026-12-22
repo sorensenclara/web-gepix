@@ -297,16 +297,24 @@
    ========================================================= */
 .gxr { background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); padding-block: clamp(24px, 3vw, 40px) var(--gx-pad); }
 .gxr h2, .gxl h2, .gxc h2 { margin: 0; color: #35194e; font-size: clamp(1.9rem, 3vw, 2.7rem); line-height: 1.12; }
-.gxr-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-.gxr-item { display: grid; gap: 8px; align-content: start; }
-.gxr-media { aspect-ratio: 3 / 2; border-radius: 14px; overflow: hidden; background: #f4edf9; margin-bottom: 6px; }
-.gxr-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.gxr-ph { display: grid; place-items: center; width: 100%; height: 100%; background: linear-gradient(135deg, #fcebf5, #f0e8f8); }
-.gxr-ph-svg { width: 44px; height: 44px; color: #71349b; opacity: .7; }
-.gxr-item h3 { margin: 0; color: #35194e; font-size: 1.15rem; }
-.gxr-item p { margin: 0; color: #4b4155; line-height: 1.45; }
-@media (max-width: 1023px) { .gxr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; } }
-@media (max-width: 479px) { .gxr-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
+.gxr h2 span { color: #ed298a; }
+.gxr-grid { list-style: none; margin: 0 auto; padding: 0; max-width: 1100px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 28px; }
+.gxr-item { display: grid; justify-items: center; align-content: start; gap: 8px; text-align: center; }
+.gxr-ico { display: grid; place-items: center; width: 80px; height: 80px; border-radius: 50%; margin-bottom: 6px; }
+.gxr-svg { width: 40px; height: 40px; }
+.gxr-f .gxr-ico { background: #fce8f3; color: #ed298a; }
+.gxr-v .gxr-ico { background: #f0e8f8; color: #71349b; }
+.gxr-item h3 { margin: 0; color: #35194e; font-size: 1.15rem; line-height: 1.25; }
+.gxr-item p { margin: 0; max-width: 24ch; color: #4b4155; line-height: 1.45; }
+@media (max-width: 1199px) { .gxr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; max-width: 640px; } }
+@media (max-width: 767px) {
+  .gxr-grid { gap: 24px 12px; }
+  .gxr-ico { width: 60px; height: 60px; margin-bottom: 2px; }
+  .gxr-svg { width: 30px; height: 30px; }
+  .gxr-item h3 { font-size: 1rem; }
+  .gxr-item p { font-size: .92rem; }
+}
+@media (max-width: 339px) { .gxr-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* =========================================================
    07 · PLANES · 08 · PREGUNTAS · 09 · CONTACTO
@@ -401,14 +409,6 @@
   .gxl .gp-plan-feats li { font-size: .95rem; }
   .gxl .gp-plan-head, .gxl .gp-plan-feats, .gxl .gp-plan-cta { padding-left: 18px; padding-right: 18px; }
   .gxl .gp-plan-prices { margin: 0 18px; }
-}
-
-/* Rubros: dos columnas compactas también en mobile */
-@media (max-width: 479px) {
-  .gxr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
-  .gxr-item h3 { font-size: 1rem; }
-  .gxr-item p { font-size: .9rem; }
-  .gxr-media { border-radius: 10px; }
 }
 
 /* Encabezados de sección más ajustados */
