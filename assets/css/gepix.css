@@ -321,7 +321,7 @@
    ========================================================= */
 .gxl { background: linear-gradient(180deg, var(--gx-lav) 0%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); padding-block: clamp(16px, 2vw, 24px) var(--gx-pad); }
 .gxl .gp-common { margin-top: 24px; }
-.gxl .pp-note { margin-top: 12px !important; }
+.gxl .pp-note { margin-top: 20px !important; }
 
 .gxq { background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); padding-block: clamp(16px, 2vw, 24px) var(--gx-pad); }
 .gxq .pp-faq-head h2 { margin: 0; color: #35194e; font-size: clamp(1.9rem, 3vw, 2.5rem); line-height: 1.12; }
