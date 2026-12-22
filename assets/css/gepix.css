@@ -87,19 +87,49 @@
   .gxh-media { aspect-ratio: 16 / 10.2; }
 }
 
-/* Problema: imagen + tarjetas + frase destacada */
+/* Figuras con foto (Beneficios, Gamificación) */
 .gx-figure { margin: 0; min-width: 0; }
 .gx-figure img { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: 0 24px 40px rgba(46, 22, 72, .18); }
 .pp-theme-gepix .pp-showcase-checks .icon { color: #e44190; }
 .pp-theme-gepix .pp-showcase-text strong { color: var(--pp-heading); }
-.gx-pains { margin-top: clamp(36px, 5vw, 56px); }
-.gx-pains .pp-module { --pp-ico: #56378d; }
-.gx-quote { margin: clamp(32px, 4vw, 48px) 0 0; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; padding: clamp(24px, 3.5vw, 36px) clamp(24px, 4vw, 44px);
-  border-radius: 24px; color: #fff; background: linear-gradient(110deg, #472769 0%, #7a3592 55%, #e44190 100%); box-shadow: 0 20px 40px rgba(71, 39, 105, .22); }
-.gx-quote .icon { width: 54px; height: 54px; }
-.gx-quote p { margin: 0; font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.4; }
-.gx-quote strong { color: #fff; }
-@media (max-width: 600px) { .gx-quote { grid-template-columns: 1fr; } .gx-quote .icon { width: 44px; height: 44px; } }
+
+/* =========================================================
+   EL PROBLEMA QUE RESOLVEMOS · rediseño (dic 2026): texto 45 % + foto 55 % con curva detrás
+   ========================================================= */
+.gxp { position: relative; overflow: hidden; padding-block: 80px; background: linear-gradient(120deg, #f7f2fb 0%, #f4edf9 45%, #fcebf5 100%); }
+.gxp-grid { display: grid; grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); gap: clamp(48px, 4.5vw, 64px); align-items: center; }
+.gxp-copy { display: grid; gap: 18px; align-content: center; }
+.gxp-copy > p { margin: 0; max-width: 34em; color: #3d3247; font-size: clamp(1rem, 1.15vw, 1.15rem); line-height: 1.55; }
+.gxp-copy strong { color: #35194e; }
+.gxp-kicker { margin: 0; display: flex; align-items: center; gap: 14px; color: #c81d73 !important; font-weight: 700; font-size: clamp(.8rem, 1vw, .95rem) !important; letter-spacing: .1em; text-transform: uppercase; }
+.gxp-kicker::after { content: ""; width: 56px; height: 2px; border-radius: 2px; background: #ed298a; flex: none; }
+.gxp h2 { margin: 0 0 4px; font-size: clamp(2.75rem, 3.2vw, 3rem); line-height: 1.05; letter-spacing: -.01em; }
+.gxp h2 span { display: block; }
+.gxp-l1 { color: #35194e; }
+.gxp-l2 { color: #ed298a; }
+.gxp-copy .gxp-close { display: flex; align-items: center; gap: 12px; margin-top: 6px; color: #35194e; font-weight: 700; font-size: clamp(1.05rem, 1.35vw, 1.3rem); line-height: 1.3; }
+.gxp-close .icon { width: 1.6em; height: 1.6em; color: #ed298a; flex: none; }
+
+.gxp-media { position: relative; isolation: isolate; margin: 0; padding: 0; }
+.gxp-curve { position: absolute; z-index: -1; left: -6.5%; top: -13%; width: 104%; height: auto; pointer-events: none; }
+.gxp-photo { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 24px; box-shadow: 0 18px 40px rgba(53, 25, 78, .12); }
+
+@media (max-width: 1199px) {
+  .gxp { padding-block: 56px; }
+  .gxp-grid { gap: clamp(28px, 3.5vw, 44px); grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); }
+  .gxp h2 { font-size: clamp(2rem, 3.6vw, 2.5rem); }
+  .gxp-copy { gap: 14px; }
+  .gxp-curve { left: -5%; top: -11%; width: 100%; }
+}
+@media (max-width: 767px) {
+  .gxp { padding-block: 40px 48px; }
+  .gxp-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-inline: clamp(20px, 5.5vw, 24px); }
+  .gxp h2 { font-size: clamp(2rem, 9vw, 2.25rem); }
+  .gxp-curve { left: -3.5%; top: -10%; width: 100%; }
+  .gxp-photo { border-radius: 16px; }
+  .gxp-kicker { letter-spacing: .06em; font-size: .78rem !important; gap: 10px; }
+  .gxp-kicker::after { width: 28px; }
+}
 
 /* Beneficios: imagen de la estación de servicio al lado del encabezado */
 .gx-benefits-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(28px, 4vw, 56px); align-items: center; margin-bottom: clamp(32px, 4vw, 48px); }
