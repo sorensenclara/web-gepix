@@ -87,12 +87,6 @@
   .gxh-media { aspect-ratio: 16 / 10.2; }
 }
 
-/* Figuras con foto (Beneficios, Gamificación) */
-.gx-figure { margin: 0; min-width: 0; }
-.gx-figure img { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: 0 24px 40px rgba(46, 22, 72, .18); }
-.pp-theme-gepix .pp-showcase-checks .icon { color: #e44190; }
-.pp-theme-gepix .pp-showcase-text strong { color: var(--pp-heading); }
-
 /* =========================================================
    EL PROBLEMA QUE RESOLVEMOS · rediseño (dic 2026): texto 45 % + foto 55 % con curva detrás
    ========================================================= */
@@ -172,48 +166,9 @@
   .gxb-wave { height: 30px; }
 }
 
-/* Cómo funciona: flujo del panel a las pantallas */
-.gx-flow { margin: clamp(8px, 2vw, 24px) auto 0; max-width: 1100px; }
-.gx-flow img { display: block; width: 100%; height: auto; border-radius: 28px; }
-.pp-section .gx-tagline { margin-inline: auto !important; }
-.gx-tagline { display: flex; align-items: center; justify-content: center; gap: 12px; width: fit-content; margin: 18px auto 0; padding: 10px 24px; border-radius: 999px;
-  border: 2px solid #f3b7d5; background: #fff; color: var(--pp-heading); font-weight: 700; font-size: clamp(1.02rem, 1.8vw, 1.25rem); text-align: center; }
-.gx-tagline .icon { width: 1.3em; height: 1.3em; color: #e44190; flex: none; }
-.gx-tagline em { font-style: normal; color: #b81f6c; }
-
-/* Gamificación */
-.gx-game { background: linear-gradient(180deg, #2e1648 0%, #472769 100%); color: #fff; }
-.gx-game h2, .gx-game h3 { color: #fff; }
-.gx-game .pp-showcase-text { color: rgba(255, 255, 255, .88); }
-.gx-game .pp-showcase-text strong { color: #fff; }
-.gx-badge { display: inline-flex; align-items: center; gap: 10px; width: fit-content; padding: 6px 18px; border-radius: 999px; background: rgba(255, 255, 255, .1);
-  border: 1px solid rgba(255, 255, 255, .28); font-weight: 700; color: #fff; }
-.gx-badge .icon { width: 1.3em; height: 1.3em; color: #ff9ccc; }
-.gx-game .gx-figure img { box-shadow: 0 30px 50px rgba(10, 2, 24, .4); }
-.gx-game-sub { margin: clamp(40px, 5vw, 64px) 0 22px; font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
-.gx-game-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
-.gx-game-steps li { display: grid; gap: 14px; align-content: start; padding: 16px 16px 22px; border-radius: 22px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); }
-.gx-game-steps img { width: 100%; height: 200px; object-fit: cover; object-position: center 30%; border-radius: 16px; }
-.gx-game-steps .gx-step-num { color: #ff9ccc; font-weight: 700; letter-spacing: .08em; font-size: .85rem; }
-.gx-game-steps h3 { font-size: 1.3rem; margin: 0; }
-.gx-game-steps p { margin: 0; color: rgba(255, 255, 255, .82); line-height: 1.45; }
-.gx-more { margin-top: clamp(32px, 4vw, 48px); padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: #fff; color: var(--pp-text); }
-.gx-more h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: var(--pp-heading); font-size: 1.35rem; }
-.gx-more h3 .icon { width: 1.2em; height: 1.2em; color: #e44190; }
-.gx-more ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
-.gx-more li { display: grid; grid-template-columns: 44px 1fr; gap: 4px 14px; align-content: start; }
-.gx-more li .icon { grid-row: span 2; width: 44px; height: 44px; padding: 10px; border-radius: 50%; background: #fbe6f1; color: #b81f6c; }
-.gx-more strong { color: var(--pp-heading); }
-.gx-more p { margin: 0; color: var(--pp-muted); font-size: .95rem; line-height: 1.4; }
-@media (max-width: 980px) { .gx-more ul { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 760px) { .gx-game-steps { grid-template-columns: minmax(0, 1fr); } .gx-game-steps img { height: 220px; } }
-@media (max-width: 560px) { .gx-more ul { grid-template-columns: 1fr; } }
-
 /* Pestaña de formulario */
 .pp-theme-gepix .pp-form .pp-btn-primary { background: linear-gradient(90deg, #e44190 0%, #a8358f 50%, #56378d 100%); }
 .pp-theme-gepix .pp-form .pp-btn-primary:hover { background: var(--pp-heading); }
-@media (max-width: 900px) { .pp-showcase-grid .gx-figure { margin-top: 8px; } .gx-pains { margin-top: 28px; } .gx-game-sub { margin-top: 40px; } }
-
 /* Planes: Básico, Plus y PlusGame */
 .gp-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .gx-plan-dark .gp-plan-head, .gx-plan-dark .gp-plan-name, .gx-plan-dark .gp-plan-sub { color: #fff; }
@@ -227,65 +182,248 @@
 @media (max-width: 1080px) { .gp-grid-3 { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; } }
 @media (max-width: 860px) { .gp-grid-3 .gp-plan { grid-row: auto; grid-template-rows: auto auto auto auto; } }
 
-/* El panel: capturas reales en ventana de navegador */
-.gx-panel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 36px); }
-.gx-panel-shot { margin: 0; display: grid; gap: 10px; }
-.gx-panel-shot img { display: block; width: 100%; height: auto; }
-.gx-panel-shot figcaption { padding: 0 24px; color: var(--pp-muted); line-height: 1.45; }
-.gx-panel-shot figcaption strong { display: block; color: var(--pp-heading); font-size: 1.15rem; }
-@media (max-width: 900px) { .gx-panel-grid { grid-template-columns: minmax(0, 1fr); } .gx-panel-shot figcaption { padding: 0 8px; } }
-
-/* Banda de llamada a la acción: degradé de marca con el isotipo, sin foto */
-.pp-cta.gx-cta { overflow: hidden; background: radial-gradient(60% 90% at 85% 50%, rgba(228, 65, 144, .55) 0%, rgba(228, 65, 144, 0) 70%), linear-gradient(110deg, #2e1648 0%, #472769 55%, #7a3592 100%); }
-.gx-cta::after { content: ""; position: absolute; right: max(4vw, calc((100vw - 1240px) / 2)); top: 50%; width: clamp(180px, 26vw, 340px); aspect-ratio: 1; transform: translateY(-50%);
-  background: url('../img/recursos/gepix-isotipo-blanco.svg') center / contain no-repeat; opacity: .9; pointer-events: none; }
-.gx-cta .pp-container { position: relative; z-index: 1; }
-@media (max-width: 860px) { .pp-cta.gx-cta { background: linear-gradient(160deg, #2e1648 0%, #472769 60%, #7a3592 100%); } .gx-cta::after { width: 140px; top: 24px; right: 16px; transform: none; opacity: .18; } }
 
 /* =========================================================
-   CONTINUIDAD ENTRE SECCIONES (dic 2026)
-   Hero → Problema: mismo tono en la unión (#F9EEF7) · Problema → Beneficios: fundido a blanco
-   Beneficios → Cómo funciona: doble onda lavanda · Cómo funciona → Panel: fundido a blanco
-   Panel → Gamificación: onda a violeta oscuro · Gamificación → Banner: mismo violeta en la unión
-   Banner → Para quién: onda blanca · Para quién → Planes → Sobre GEPIX: fundido y fondo lavanda continuo
-   Sobre GEPIX → Preguntas → Material: fundidos suaves
+   ESTRUCTURA DE LA LANDING (dic 2026) · espaciados comunes y accesibilidad
+   Desktop 64–80 px · tablet 48–56 px · mobile 32–40 px
    ========================================================= */
-:root { --gx-fade: 72px; --gx-wave-h: 72px; --gx-join: #f9eef7; --gx-lav: #f7f2fb; --gx-violet-join: #3b1f5c; }
-@media (max-width: 1199px) { :root { --gx-fade: 48px; --gx-wave-h: 46px; } }
-@media (max-width: 767px) { :root { --gx-fade: 28px; --gx-wave-h: 28px; } }
+:root { --gx-pad: clamp(56px, 4.6vw, 72px); --gx-fade: 72px; --gx-wave-h: 64px; --gx-join: #f9eef7; --gx-lav: #f7f2fb; --gx-dark: #2e1648; }
+@media (max-width: 1199px) { :root { --gx-pad: 52px; --gx-fade: 48px; --gx-wave-h: 46px; } }
+@media (max-width: 767px) { :root { --gx-pad: 32px; --gx-fade: 28px; --gx-wave-h: 28px; } }
 
-/* Hero → Problema: el borde inferior del hero termina exactamente en el tono con el que empieza Problema */
+
+/* El desplazamiento a las anclas lo resuelve html { scroll-padding-top } de styles.css (alto del menú + 8 px) */
+.pp section[id], .pp [id="demo"], .pp [id^="plan-"] { scroll-margin-top: 8px; }
+@media (max-width: 767px) { .pp .pp-container { padding-inline: 20px; } }
+.pp-theme-gepix a:focus-visible, .pp-theme-gepix button:focus-visible, .pp-theme-gepix summary:focus-visible,
+.pp-theme-gepix input:focus-visible, .pp-theme-gepix textarea:focus-visible { outline: 3px solid #ed298a; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Etiquetas sobre fondo claro: fucsia oscuro para contraste AA en texto chico (#C81D73 sobre blanco 5:1) */
+.gxb-kicker { color: #c81d73; }
+
+/* Botón flotante de WhatsApp: se oculta sobre el formulario y el pie */
+.wa-float { transition: opacity .2s, transform .2s; }
+.wa-float.is-hidden { opacity: 0; transform: translateY(16px); pointer-events: none; }
+@media (max-width: 767px) { .wa-float { width: 48px; height: 48px; right: 14px; bottom: 14px; } .wa-float .icon { width: 26px; height: 26px; } }
+
+/* Marca de respuestas que GENEOS tiene que validar antes de publicar */
+.gx-pending { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 6px; background: #fff3c4; color: #6b4e00; font-size: .78rem; font-weight: 700; }
+
+/* Beneficios: menos aire al pie, la onda queda dentro del padding */
+.gxb { padding-block: var(--gx-pad) calc(var(--gx-pad) * .6 + var(--gx-wave-h)); }
+.gxb-wave { height: calc(var(--gx-wave-h) + 1px); }
+.gxb-head { margin-bottom: clamp(28px, 3.4vw, 44px); }
+
+/* =========================================================
+   04 · CÓMO FUNCIONA + INTERFAZ REAL
+   ========================================================= */
+.gxf { position: relative; background: var(--gx-lav); padding-block: clamp(16px, 2vw, 28px) calc(var(--gx-pad) * .8 + var(--gx-wave-h)); }
+.gxf h2 { margin: 0; color: #35194e; font-size: clamp(1.9rem, 3vw, 2.7rem); line-height: 1.12; }
+.gxf-head .gxf-sub { margin: -6px 0 0; color: #c81d73; font-weight: 700; font-size: clamp(1.05rem, 1.4vw, 1.25rem); }
+.gxf-steps { list-style: none; margin: 0 auto; padding: 0; max-width: 1100px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.gxf-step { position: relative; display: grid; justify-items: center; text-align: center; gap: 6px; }
+.gxf-step .gxb-ico { margin-bottom: 6px; }
+.gxf-num { color: #c81d73; font-weight: 700; font-size: .85rem; letter-spacing: .08em; }
+.gxf-step h3 { margin: 0; color: #35194e; font-size: 1.2rem; }
+.gxf-step p { margin: 0; max-width: 22ch; color: #4b4155; line-height: 1.45; }
+.gxf-step:not(:last-child)::after { content: ""; position: absolute; top: 32px; left: calc(50% + 44px); right: calc(-50% + 44px); border-top: 2px dashed #dccbf1; }
+.gxf-viewer { max-width: 900px; margin: clamp(32px, 4vw, 48px) auto 0; display: grid; gap: 14px; }
+.gxf-tabs { display: flex; justify-content: center; gap: 6px; padding: 5px; margin: 0 auto; width: fit-content; border-radius: 999px; background: #fff; border: 1px solid #e6dbf1; }
+.gxf-tabs [role="tab"] { min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px; background: transparent; color: #35194e; font: inherit; font-weight: 600; cursor: pointer; }
+.gxf-tabs [role="tab"][aria-selected="true"] { background: #35194e; color: #fff; }
+.gxf-tabs [role="tab"]:hover:not([aria-selected="true"]) { background: #f0e8f8; }
+.gxf-panel figure { margin: 0; display: grid; gap: 6px; }
+.gxf-zoom { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 22px; }
+.gxf-zoom img { display: block; width: 100%; height: auto; }
+.gxf-zoom-hint { position: absolute; right: 7%; bottom: 10%; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(53, 25, 78, .82); color: #fff; font-size: .85rem; font-weight: 600; }
+.gxf-zoom-hint .icon { width: 1em; height: 1em; }
+.gxf-panel figcaption { text-align: center; color: #4b4155; line-height: 1.5; max-width: 60ch; margin: 0 auto; }
+.gxf-cta { margin: 0; text-align: center; }
+.gxf-cta a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #c81d73; font-weight: 700; text-decoration: none; }
+.gxf-cta a:hover { text-decoration: underline; }
+.gxf-cta .icon { width: 1em; height: 1em; }
+.gxf-dialog { width: min(1400px, 94vw); max-height: 92vh; padding: 0; border: 0; border-radius: 16px; background: #fff; overflow: auto; }
+.gxf-dialog::backdrop { background: rgba(20, 8, 32, .75); }
+.gxf-dialog img { display: block; width: 100%; height: auto; }
+.gxf-dialog-close { position: sticky; top: 10px; float: right; margin: 10px 10px -54px 0; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #35194e; color: #fff; cursor: pointer; }
+.gxf-dialog-close .icon { width: 18px; height: 18px; }
+@media (max-width: 899px) {
+  .gxf-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+  .gxf-step::after { display: none; }
+}
+@media (max-width: 767px) {
+  .gxf-step .gxb-ico { width: 48px; height: 48px; border-radius: 16px; }
+  .gxf-step .gxb-svg { width: 26px; height: 26px; }
+  .gxf-step h3 { font-size: 1.08rem; }
+  .gxf-step p { font-size: .95rem; }
+  .gxf-tabs [role="tab"] { padding: 0 16px; }
+  .gxf-zoom-hint { right: 5%; bottom: 8%; font-size: .78rem; padding: 4px 10px; }
+}
+
+/* =========================================================
+   05 · GAMIFICACIÓN Y FIDELIZACIÓN (compacta)
+   ========================================================= */
+.gxg { position: relative; color: #fff; background: var(--gx-dark); padding-block: clamp(12px, 2vw, 32px) calc(var(--gx-pad) + var(--gx-wave-h) * .7); }
+.gxg-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 4.5vw, 64px); align-items: center; }
+.gxg-copy { display: grid; gap: 16px; }
+.gxg-kicker { margin: 0; color: #ff9ccc; font-weight: 700; font-size: clamp(.8rem, 1vw, .95rem); letter-spacing: .1em; text-transform: uppercase; }
+.gxg h2 { margin: 0; color: #fff; font-size: clamp(1.9rem, 3vw, 2.7rem); line-height: 1.1; }
+.gxg h2 span { display: block; }
+.gxg-l2 { color: #ff9ccc; }
+.gxg-copy > p { margin: 0; color: rgba(255, 255, 255, .88); line-height: 1.55; max-width: 36em; }
+.gxg-steps { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.gxg-steps li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; }
+.gxg-svg { width: 30px; height: 30px; color: #ff9ccc; }
+.gxg-steps h3 { margin: 2px 0 2px; color: #fff; font-size: 1.08rem; }
+.gxg-steps p { margin: 0; color: rgba(255, 255, 255, .8); font-size: .95rem; line-height: 1.4; }
+.gxg-copy .gxg-plan { color: #fff; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.gxg-plan a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #ff9ccc; font-weight: 700; text-decoration: none; }
+.gxg-plan a:hover { text-decoration: underline; }
+.gxg-plan .icon { width: 1em; height: 1em; }
+.gxg-media { margin: 0; }
+.gxg-media img { display: block; width: 100%; height: auto; border-radius: 20px; }
+.gxg-wave { height: calc(var(--gx-wave-h) * .7 + 1px); }
+@media (max-width: 1023px) { .gxg-steps { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+@media (max-width: 767px) {
+  .gxg-grid { grid-template-columns: minmax(0, 1fr); }
+  .gxg-media { max-width: 600px; }
+  .gxg-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) { .gxg-steps { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+
+/* =========================================================
+   06 · SOLUCIONES POR RUBRO (sin tarjetas: foto, título y texto)
+   ========================================================= */
+.gxr { background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); padding-block: clamp(24px, 3vw, 40px) var(--gx-pad); }
+.gxr h2, .gxl h2, .gxc h2 { margin: 0; color: #35194e; font-size: clamp(1.9rem, 3vw, 2.7rem); line-height: 1.12; }
+.gxr-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.gxr-item { display: grid; gap: 8px; align-content: start; }
+.gxr-media { aspect-ratio: 3 / 2; border-radius: 14px; overflow: hidden; background: #f4edf9; margin-bottom: 6px; }
+.gxr-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gxr-ph { display: grid; place-items: center; width: 100%; height: 100%; background: linear-gradient(135deg, #fcebf5, #f0e8f8); }
+.gxr-ph-svg { width: 44px; height: 44px; color: #71349b; opacity: .7; }
+.gxr-item h3 { margin: 0; color: #35194e; font-size: 1.15rem; }
+.gxr-item p { margin: 0; color: #4b4155; line-height: 1.45; }
+@media (max-width: 1023px) { .gxr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; } }
+@media (max-width: 479px) { .gxr-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
+
+/* =========================================================
+   07 · PLANES · 08 · PREGUNTAS · 09 · CONTACTO
+   ========================================================= */
+.gxl { background: linear-gradient(180deg, var(--gx-lav) 0%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); padding-block: clamp(16px, 2vw, 24px) var(--gx-pad); }
+.gxl .gp-common { margin-top: 24px; }
+.gxl .pp-note { margin-top: 12px !important; }
+
+.gxq { background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); padding-block: clamp(16px, 2vw, 24px) var(--gx-pad); }
+.gxq .pp-faq-head h2 { margin: 0; color: #35194e; font-size: clamp(1.9rem, 3vw, 2.5rem); line-height: 1.12; }
+.gxq .gxq-kicker { justify-content: flex-start; }
+.gxq .gxq-kicker::before { display: none; }
+.gxq .pp-faq-list summary { min-height: 44px; }
+
+.gxc { background: var(--gx-lav); padding-block: clamp(16px, 2vw, 24px) var(--gx-pad); }
+.gxc-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(24px, 3.5vw, 48px); align-items: center; }
+.gxc-brochure { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 24px; align-items: center; }
+.gxc-brochure img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 10px 24px rgba(53, 25, 78, .14); }
+.gxc-brochure h3 { margin: 0 0 8px; color: #35194e; font-size: clamp(1.2rem, 1.6vw, 1.4rem); line-height: 1.25; }
+.gxc-brochure p { margin: 0 0 16px; color: #4b4155; line-height: 1.5; }
+.gxc-brochure .pp-btn { min-height: 44px; }
+.gxc-brochure .icon { width: 1.1em; height: 1.1em; }
+.gxc-meta { font-weight: 400; font-size: .85em; opacity: .8; }
+.gxc-form { box-shadow: 0 6px 20px rgba(53, 25, 78, .06); border: 1px solid #ece4f3; }
+.gxc-form h3 { margin: 0; color: #35194e; font-size: 1.35rem; }
+.gxc-form input, .gxc-form textarea { min-height: 44px; font-size: 16px; }
+.gxc-geneos { margin-top: clamp(32px, 4vw, 48px); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 22px clamp(20px, 3vw, 32px); border-radius: 18px; background: #35194e; color: #fff; }
+.gxc-geneos-logo img { display: block; height: 40px; width: auto; }
+.gxc-geneos-copy p { margin: 0 0 8px; color: rgba(255, 255, 255, .88); line-height: 1.5; }
+.gxc-geneos-copy strong { color: #fff; }
+.gxc-geneos-copy ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.gxc-geneos-copy li { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.gxc-geneos-copy .icon { width: 1.05em; height: 1.05em; color: #ff9ccc; }
+.gxc-geneos-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: #ff9ccc; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.gxc-geneos-link:hover { text-decoration: underline; }
+.gxc-geneos-link .icon { width: 1em; height: 1em; }
+@media (max-width: 899px) {
+  .gxc-grid { grid-template-columns: minmax(0, 1fr); }
+  .gxc-form { order: -1; }
+  .gxc-geneos { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 479px) { .gxc-brochure { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; } }
+
+/* =========================================================
+   CONTINUIDAD ENTRE SECCIONES
+   Hero → Problema: mismo tono en la unión · Problema → Beneficios: fundido a blanco
+   Beneficios → Cómo funciona: doble onda lavanda · Cómo funciona → Gamificación: onda a violeta oscuro
+   Gamificación → Rubros: curva blanca discreta · Rubros → Planes: blanco a lavanda
+   Planes → Preguntas: lavanda a blanco · Preguntas → Contacto: blanco a lavanda · Contacto → pie negro
+   ========================================================= */
 .gxh { background: linear-gradient(180deg, rgba(249, 238, 247, 0) 55%, var(--gx-join) 100%), linear-gradient(115deg, #fff 0%, #fff 20%, #fcebf5 60%, #f4edf9 100%); }
 @media (max-width: 1199px) { .gxh { background: linear-gradient(180deg, #fff 0%, #fcebf5 60%, var(--gx-join) 100%); } }
 .gxh-band, .gxh-media picture { bottom: -1px; }
-
-/* Problema: arranca en el tono del hero y se funde a blanco en sus últimos px (solo el fondo) */
-.gxp { background: linear-gradient(180deg, var(--gx-join) 0%, #f5eefa 50%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
-
-/* Beneficios → Cómo funciona: la onda ya termina en #F7F2FB; menos aire arriba de Cómo funciona */
-.gxb-wave { height: var(--gx-wave-h); }
-.gxb { padding-bottom: calc(clamp(48px, 4vw, 64px) + var(--gx-wave-h)); }
-#como-funciona { padding-top: clamp(32px, 4vw, 56px); }
-
-/* Cómo funciona → Panel: fundido lavanda a blanco */
-#como-funciona { background: linear-gradient(180deg, var(--gx-lav) 0%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
-
-/* Ondas al pie de una sección (Panel y Banner comercial) */
-.gx-has-wave { position: relative; padding-bottom: calc(clamp(56px, 6vw, 96px) + var(--gx-wave-h)) !important; }
+.gxp { padding-block: var(--gx-pad); background: linear-gradient(180deg, var(--gx-join) 0%, #f5eefa 50%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
 .gx-wave { position: absolute; left: 0; right: 0; bottom: -1px; display: block; width: 100%; height: calc(var(--gx-wave-h) + 1px); pointer-events: none; }
-.gx-cta .gx-wave { z-index: 2; }
 
-/* Gamificación → Banner comercial: mismo violeta en la unión */
-.gx-game { background: linear-gradient(180deg, #2e1648 0%, #472769 70%, var(--gx-violet-join) 100%); padding-top: clamp(40px, 4.5vw, 72px); }
-.pp-cta.gx-cta { background: linear-gradient(180deg, var(--gx-violet-join) 0%, rgba(59, 31, 92, 0) 140px), radial-gradient(60% 90% at 85% 50%, rgba(228, 65, 144, .55) 0%, rgba(228, 65, 144, 0) 70%), linear-gradient(110deg, #2e1648 0%, #472769 55%, #7a3592 100%); }
-@media (max-width: 860px) { .pp-cta.gx-cta { background: linear-gradient(180deg, var(--gx-violet-join) 0%, #472769 45%, #7a3592 100%); } }
-.pp-cta.gx-cta::after { top: calc(50% - var(--gx-wave-h) / 2); }
+/* =========================================================
+   COMPACTACIÓN (dic 2026): menos alto sin cambiar contenidos
+   ========================================================= */
+/* Beneficios: tarjetas más bajas */
+.gxb-card { padding: 20px 22px; gap: 16px; }
+.gxb-card h3 { margin-bottom: 6px; }
+@media (max-width: 767px) { .gxb-card { padding: 14px 14px 16px; } .gxb-grid { gap: 10px; } .gxb-card p { font-size: .95rem; } }
 
-/* Para quién → Planes: fundido blanco a lavanda; Planes y Sobre GEPIX comparten el mismo lavanda continuo */
-#para-quien { padding-top: clamp(40px, 4.5vw, 64px); background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); }
-#planes, #nosotros { background-color: var(--gx-lav); }
-#nosotros { padding-top: clamp(32px, 3.5vw, 56px); }
+/* Cómo funciona: pasos compactos en fila y visor más contenido */
+.gxf-head { margin-bottom: clamp(20px, 2.6vw, 32px); }
+.gxf-viewer { max-width: 800px; margin-top: clamp(24px, 3vw, 36px); gap: 10px; }
+.gxf-panel figure { gap: 2px; }
+.gxf-zoom { margin-block: -18px -8px; }
+@media (max-width: 767px) {
+  .gxf-steps { gap: 18px 12px; }
+  .gxf-zoom { margin-block: -8px -4px; }
+}
 
-/* Sobre GEPIX → Preguntas → Material: fundidos lavanda ↔ blanco */
-#nosotros { background: linear-gradient(180deg, var(--gx-lav) 0%, var(--gx-lav) calc(100% - var(--gx-fade)), #fff 100%); }
-#faq { background: linear-gradient(180deg, #fff 0%, #fff calc(100% - var(--gx-fade)), var(--gx-lav) 100%); }
+/* Planes: tarjetas más bajas y alineadas */
+.gxl .gp-grid-3 { gap: 20px; }
+.gxl .gp-plan-head { padding: 16px 24px 14px; }
+.gxl .gp-plan-name { font-size: clamp(1.5rem, 2.2vw, 1.85rem); }
+.gxl .gp-plan-sub { font-size: .98rem; }
+.gxl .gp-plan-prices { margin: 0 24px; padding-top: 14px; }
+.gxl .gp-price { padding-bottom: 12px; }
+.gxl .gp-price-amount { font-size: clamp(2.2rem, 3.4vw, 2.8rem); }
+.gxl .gp-plan-feats { padding: 14px 24px 4px; }
+.gxl .gp-feats-title { margin-bottom: 10px; }
+.gxl .gp-plan-feats ul { gap: 7px; }
+.gxl .gp-plan-feats li { font-size: .97rem; }
+.gxl .gp-plan-cta { padding: 16px 24px 20px; }
+.gxl .gp-plan { box-shadow: 0 4px 14px rgba(53, 25, 78, .06); border-color: #ece4f3; }
+.gxl .gp-common { margin-top: 18px; padding: 10px 16px; }
+@media (max-width: 1080px) { .gxl .gp-grid-3 { max-width: 620px; } }
+@media (max-width: 767px) {
+  .gxl .gp-plan-feats li { font-size: .95rem; }
+  .gxl .gp-plan-head, .gxl .gp-plan-feats, .gxl .gp-plan-cta { padding-left: 18px; padding-right: 18px; }
+  .gxl .gp-plan-prices { margin: 0 18px; }
+}
+
+/* Rubros: dos columnas compactas también en mobile */
+@media (max-width: 479px) {
+  .gxr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+  .gxr-item h3 { font-size: 1rem; }
+  .gxr-item p { font-size: .9rem; }
+  .gxr-media { border-radius: 10px; }
+}
+
+/* Encabezados de sección más ajustados */
+.gxb-head { gap: 12px; }
+@media (max-width: 767px) { .gxb-head { margin-bottom: 22px; } .gxb-head > p:last-child { font-size: 1rem; } }
+
+/* Contacto */
+.gxc-form { padding: clamp(20px, 2.4vw, 28px); gap: 12px; }
+.gxc-form textarea { min-height: 88px; }
+/* Mobile: contacto y preguntas más compactos */
+@media (max-width: 767px) {
+  .gxc-geneos { margin-top: 24px; padding: 18px; gap: 10px; }
+  .gxc-geneos-logo img { height: 32px; }
+  .gxc-grid { gap: 22px; }
+  .gxq .pp-faq { gap: 18px; }
+  .gxq .pp-faq-list summary { padding: 12px 0; font-size: .98rem; }
+  .gxg-copy { gap: 12px; }
+}

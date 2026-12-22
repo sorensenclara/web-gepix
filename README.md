@@ -1,23 +1,36 @@
-# GEPIX · sitio comercial
+# GEPIX · landing comercial
 
-Landing comercial de **GEPIX — Cartelería Digital Inteligente**, producto de la Cooperativa GENEOS.
-Dominio previsto: **a definir**. Todavía **no está publicada**.
+Landing de **GEPIX — software de cartelería digital**, producto de la Cooperativa GENEOS.
+Versión de desarrollo en GitHub Pages: https://sorensenclara.github.io/web-gepix/ (marcada `noindex` hasta definir el dominio comercial oficial).
 
-Sitio estático e independiente, con el mismo HTML, CSS y JS compartidos que web-gema, web-gerp, web-geagro, web-gemedical y web-geclub. Las rutas son relativas.
+Sitio estático, sin dependencias: HTML + CSS + JS. Las rutas son relativas.
 
-## Estructura
+## Estructura (dic 2026)
 
-- `index.html`: la landing (hero, problema que resolvemos, beneficios, cómo funciona, gamificación, para quién es, sobre GENEOS, preguntas frecuentes, brochure y formulario de demo).
-- `assets/css/`: `styles.css`, `site.css`, `product.css` (compartidos) y `gepix.css` (tema violeta #472769 / fucsia #E44190 del brochure, hero claro y sección de gamificación).
-- `assets/js/`: `main.js`, `product.js` (formulario de demo por WhatsApp y preguntas frecuentes) y `site.js`.
-- `assets/img/gepix/`: imágenes tomadas del brochure. `assets/img/recursos/`: logotipo GEPIX en color y en blanco (SVG vectorial sacado del brochure).
-- `assets/descargas/brochure-gepix.pdf`: brochure comprimido (1,5 MB).
-- `404.html`, `robots.txt`, `sitemap.xml`, `_headers`, `.github/workflows/pages.yml`.
+1. Hero (H1 único)
+2. El problema que resolvemos
+3. Beneficios
+4. Cómo funciona + interfaz real (pestañas con capturas reales del panel, ampliables)
+5. Gamificación y fidelización
+6. Soluciones por rubro
+7. Planes y precios (Básico $20.000 · Plus $40.000 · PlusGame $60.000, por mes)
+8. Preguntas frecuentes
+9. Contacto + brochure + respaldo de GENEOS (formulario de demo por WhatsApp)
+10. Footer
+
+## Archivos
+
+- `index.html`: la landing.
+- `assets/css/`: `styles.css`, `site.css`, `product.css` (compartidos con las otras webs de GENEOS) y `gepix.css` (todo lo propio de GEPIX).
+- `assets/js/`: `main.js`, `site.js`, `product.js` (formulario y preguntas, compartidos) y `gepix.js` (pestañas del visor, ampliación de capturas, botón de WhatsApp).
+- `assets/img/gepix/`: imágenes con nombres descriptivos (`gepix-software-carteleria-digital.webp`, `gepix-dashboard.webp`, `gepix-publicidades.webp`, `gepix-gamificacion-qr.webp`, etc.).
 
 ## Pendiente
 
-- Planes: Básico $20.000 (1 pantalla), Plus $40.000 (hasta 5) y PlusGame $60.000 (Plus + gamificación), por mes.
-- Al definir el dominio: actualizar `canonical`, `og:url`, `robots.txt` y `sitemap.xml`.
+- Fotos reales para los rubros **Comercios y locales** e **Instituciones y organizaciones** (hoy muestran un espacio con ícono).
+- Capturas reales de **Playlists** y **Pantallas** para sumar al visor (ver `SHOTS` en el generador).
+- Validar 3 respuestas de las preguntas frecuentes (marcadas «Pendiente de validación» en la página).
+- Al definir el dominio oficial: quitar `noindex`, actualizar `canonical`, `og:url`, `robots.txt`, `sitemap.xml` y los datos estructurados.
 
 ## Ver localmente
 
