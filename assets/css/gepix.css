@@ -427,3 +427,29 @@
   .gxq .pp-faq-list summary { padding: 12px 0; font-size: .98rem; }
   .gxg-copy { gap: 12px; }
 }
+
+/* =========================================================
+   PLANES · diferenciación cromática (dic 2026)
+   Básico #59418D · Plus #432363 · PlusGame #C91D78 → #E42D8B, con cinta «Gamificación»
+   ========================================================= */
+.gxl .gp-plan { position: relative; }
+.gxl .gp-plan-head { align-content: start; }
+.gxl .gx-plan-plusgame .gp-plan-head { background: linear-gradient(120deg, #c91d78 0%, #e42d8b 100%); }
+.gxl .gx-plan-plusgame { border: 1.5px solid #f3a6cb; }
+.gxl .gp-plan .gp-btn { background: var(--gp-c); color: #fff; text-shadow: none; }
+.gxl .gx-plan-plusgame .gp-btn { background: linear-gradient(90deg, #c91d78 0%, #e42d8b 100%); }
+.gxl .gp-plan .gp-btn:hover, .gxl .gp-plan .gp-btn:focus-visible { background: #35194e; color: #fff; }
+.gxl .gp-feats-title { color: var(--gp-c); }
+.gxl .gx-plan-plusgame .gp-feats-title { color: #a8155f; }
+.gxl .gp-check { background: color-mix(in srgb, var(--gp-c) 13%, #fff); color: var(--gp-c); }
+.gxl .gx-plan-plusgame .gp-check { color: #a8155f; }
+/* Cinta diagonal: fuera del flujo, no cambia la altura del encabezado ni mueve el título */
+.gx-ribbon { position: absolute; z-index: 2; top: 34px; right: -46px; width: 190px; padding: 5px 0; transform: rotate(45deg);
+  background: #35194e; color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; text-align: center;
+  box-shadow: 0 2px 6px rgba(20, 8, 32, .25); pointer-events: none; }
+.gx-plan-pad { display: none; width: .8em; height: .8em; margin-left: 10px; vertical-align: -.05em; }
+/* Mobile angosto (menos de 380 px): en lugar de la cinta, ícono de juego junto al título */
+@media (max-width: 379px) {
+  .gx-ribbon { display: none; }
+  .gx-plan-pad { display: inline-block; }
+}
